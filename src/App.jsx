@@ -94,6 +94,16 @@ export default function App() {
         <p className="footer-disclaimer">
           Curious Me is not a medical service and does not provide medical advice.
         </p>
+        <p className="footer-disclaimer" style={{ marginTop: '0.35rem', opacity: 0.72 }}>
+          <a
+            href="https://daydream.ae"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: 'inherit', textDecoration: 'none' }}
+          >
+            Built by Daydream
+          </a>
+        </p>
       </footer>
     </div>
   )
